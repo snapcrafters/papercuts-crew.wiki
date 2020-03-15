@@ -1,5 +1,4 @@
-This page gives a little more explanation on how to test the different parts.
-
+This page gives a little more explanation on how to test snaps and what to look for.
 ## Functionality
 
 - [ ] Runs without crashing
