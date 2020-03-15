@@ -13,7 +13,7 @@ This page gives a little more explanation on how to test snaps and what to look 
 
 - [ ] Starts quickly
 - [ ] Installed Size comparable to regular package
-  You can see the size of an apt package using `snap info SNAPNAME`. This is the _installed_ size of the snap. When you download `.deb` packages or installers, they are often compressed and the installed size is larger than the size of the package.
+  Please include the size difference in your test report. You can see the size of an apt package using `snap info SNAPNAME`. This is the _installed_ size of the snap. When you download `.deb` packages or installers, they are often compressed and the installed size is larger than the size of the package.
 
   - You can see the installed size of a package from the Ubuntu/Debian archive using `apt show NAME | grep Installed-Size`.
   - You can see the installed size of a `.deb` package you download by running `apt show ./FILE-NAME.deb | grep Installed-Size` in the directory where the downloaded package is.
