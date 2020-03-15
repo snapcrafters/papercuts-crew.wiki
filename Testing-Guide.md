@@ -1,3 +1,5 @@
+This page gives a little more explanation on how to test the different parts.
+
 ## Functionality
 
 - [ ] Runs without crashing
