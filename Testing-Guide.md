@@ -6,6 +6,7 @@ This page gives a little more explanation on how to test snaps and what to look 
 - [ ] All functionality works
   Often, users complain about broken functionality in the software store. Make sure to check any complaints you see there. It's also useful to check the bugtracker for the application, to see if users are reporting snap-specific problems.
 - [ ] Works on Wayland
+  On Ubuntu desktop, you can switch to Wayland at the login screen. Click the gear and choose "Ubuntu on Wayland".
 - [ ] Is up-to-date
 
 
