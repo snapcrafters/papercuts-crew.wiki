@@ -2,5 +2,5 @@ The Snapcrafters Papercuts Crew is an initiative to **improve the quality of Des
 
 This is how you can help:
 
-* [Test snaps](Testing Guide) and document their issues.
-* [Fix snaps](Fixing Guide).
+* [[Test snaps|Testing Guide]] and document their issues.
+* [[Fix snaps|Fixing Guide]].
