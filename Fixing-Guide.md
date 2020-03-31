@@ -28,12 +28,13 @@ This page gives a little more explanation on how to fix common issues in desktop
 - [ ] **Title, summary, description and license are correct**
 - [ ] **Store Icon is correct**
 - [ ] **Website and contact url are correct**
-- [ ] **Has screenshots**
-
 
   Title, summary, description, license and store Icons can be specified in the `snapcraft.yaml` file. That is the best place to update them. However, some snaps override this metadata from the snapcraft store website. In that case, one of the publishers will need to update the metadata manually.
 
   > Note: some desktop applications already specify their metadata in AppStream files (`appdata.xml` or `metainfo.xml`). If that is the case, read [using AppStream metadata in snaps](https://snapcraft.io/docs/using-external-metadata#heading--appstream) on how you can get Snapcraft to get the Metadata from AppStream files. This method is preferred because then publishers only need to update the metadata once for all the packaging methods.
+
+
+- [ ] **Has screenshots**
 
   Screenshots can only be updated in the snapcraft store website, so you will need to contact the publishers to do that for you.
 
