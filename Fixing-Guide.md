@@ -23,6 +23,8 @@ This page gives a little more explanation on how to fix common issues in desktop
 
   You can also use [the `cleanup` part]( https://snapcraft-utils-library.readthedocs.io/en/latest/lib/cleanup.html#manually-adding-to-snapcraft-yaml) to reduce the snap size. It automatically removes any files from the snap, if they already exist in one of the content snaps.
 
+   See [Reducing the size of desktop snaps](https://forum.snapcraft.io/t/reducing-the-size-of-desktop-snaps/17280) for more tips.
+
 ## Metadata
 
 - [ ] **Title, summary, description and license are correct**
